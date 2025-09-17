@@ -1,9 +1,9 @@
 programa {
   funcao inicio() {
-    
-    inteiro numero, maiorNumero = -99999
+    // houve alteração no maiornúmero
+    inteiro numero, maiorNumero = -999
 
-    
+    // 
     inteiro quantidadeNumeros
     escreva("Quantos números ? ")
     leia(quantidadeNumeros)
